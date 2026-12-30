@@ -47,6 +47,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.VeritasData.HttpClients" Version="11.0.4" />
         <PackageReference Include="Soenneker.VeritasData.OpenApiClient" Version="11.0.3" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
 </Project>
